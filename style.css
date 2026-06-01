@@ -1,0 +1,45 @@
+body{
+    background: linear-gradient(135deg,#74ebd5,#9face6);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial, sans-serif;
+}
+
+.weather-card{
+    width:100%;
+    max-width:500px;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.weather-info{
+    text-align:center;
+}
+
+.weather-info h2{
+    margin-bottom:10px;
+}
+
+.temp{
+    font-size:50px;
+    font-weight:bold;
+    color:#0d6efd;
+}
+
+.details{
+    display:flex;
+    justify-content:space-between;
+    margin-top:20px;
+}
+
+.detail-box{
+    background:#f8f9fa;
+    padding:15px;
+    border-radius:10px;
+    width:48%;
+    text-align:center;
+}
